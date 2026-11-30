@@ -1,19 +1,19 @@
-# JB4 Monitor – downloads
+# Advanced Logging Companion – downloads
 
 This repository holds **downloadable builds only**. **There is no source code in this repository** — just this README and the compiled apps on the Releases page.
 
-> **Disclaimer.** JB4 Monitor is an independent app. It is **not affiliated with, endorsed by, or associated with BMS (Burger Motorsports/JB4), Dragy, or Fuel-It.** Any issues or bugs must be reported through the app, not to those companies.
+> **Disclaimer.** **Advanced Logging Companion** is an independent app. It is **not affiliated with, endorsed by, or associated with BMS (Burger Motorsports/JB4), Dragy, or Fuel-It.** Any issues or bugs must be reported through the app, not to those companies.
 
 ## Downloads (latest)
 
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
-| Android | 0.5.9 | [v0.5.9-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.9-android) | [JB4-Monitor-0.5.9.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.9-android/JB4-Monitor-0.5.9.apk) |
+| Android | 0.6.0 | [v0.6.0-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.0-android) | [JB4-Monitor-0.6.0.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.0-android/JB4-Monitor-0.6.0.apk) |
 | iPhone | 0.6.3 (unsigned) | [v0.6.3-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.3-ios) | [JB4Monitor-0.6.3-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.3-ios/JB4Monitor-0.6.3-unsigned.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
-Android 0.5.9 is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Includes auto-read-on-connect and a Connect Kit auto-reconnect fix. Debug/dev builds are separate and unminified.
+Android 0.6.0 (**Advanced Logging Companion**) is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Includes auto-read-on-connect and a Connect Kit auto-reconnect fix. Debug/dev builds are separate and unminified.
 
 iPhone 0.6.3 is built **symbol-stripped, with Swift reflection metadata removed and the protocol Bluetooth IDs hidden** (harder to decompile). It stays unsigned, so you sign it yourself.
 
@@ -21,16 +21,16 @@ iPhone 0.6.3 is built **symbol-stripped, with Swift reflection metadata removed 
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
-- `JB4-Monitor-0.5.9.apk` — `5cad17f90b625866402ab5ec9c6187ff730e95dc0ebf855a63807eb0ad3eb59e`
+- `JB4-Monitor-0.6.0.apk` — `e4832ecc9b9831f6a0ed4e77db8ed87ca10c25e27e5a96532cc64e10d46685cf`
 - `JB4Monitor-0.6.3-unsigned.ipa` — `85794e2b36f340442b3b1fd5c431bb6923563e9b66d6f5948a4dfbdc3ce6b77f`
 
 ## What the app is
 
-A live-data gauge, logging and tuning companion for a car running a **JB4** tuner (built and tested around a 2022 Genesis G70 3.3T). It talks to your JB4's Bluetooth adapter directly over Bluetooth. **No JB4 account, login or licence is used or needed.**
+**Advanced Logging Companion** is a live-data gauge, logging and tuning companion for a car running a **JB4** tuner (built and tested around a 2022 Genesis G70 3.3T). It talks to your JB4's Bluetooth adapter directly over Bluetooth. **No JB4 account, login or licence is used or needed.**
 
 ## What it connects to
 
-| Device | Android 0.5.9 | iPhone 0.6.3 | Notes |
+| Device | Android 0.6.0 | iPhone 0.6.3 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
@@ -77,7 +77,7 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 ## Install
 
 ### Android (APK sideload, Android 8.0 or newer)
-1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.9.apk`.
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.6.0.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
