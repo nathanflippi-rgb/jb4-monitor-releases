@@ -9,18 +9,20 @@ This repository holds **downloadable builds only**. **There is no source code in
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
 | Android | 0.5.8 | [v0.5.8-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.8-android) | [JB4-Monitor-0.5.8.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.8-android/JB4-Monitor-0.5.8.apk) |
-| iPhone | 0.6.1 (unsigned) | [v0.6.1-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.1-ios) | [JB4Monitor-0.6.1-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.1-ios/JB4Monitor-0.6.1-unsigned.ipa) |
+| iPhone | 0.6.2 (unsigned) | [v0.6.2-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.2-ios) | [JB4Monitor-0.6.2-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.2-ios/JB4Monitor-0.6.2-unsigned.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
 Android 0.5.8 is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Debug/dev builds are separate and unminified.
+
+iPhone 0.6.2 is built **symbol-stripped, with Swift reflection metadata removed and the protocol Bluetooth IDs hidden** (harder to decompile). It stays unsigned, so you sign it yourself.
 
 > **iPhone users:** the IPA is **not on the App Store and cannot be installed by tapping it in Safari.** It is **unsigned**, so iOS will refuse to open it until you **sign and install it yourself** with a free Apple ID using a sideload tool (ESign, Feather, AltStore, Sideloadly, or TrollStore). See [Install → iPhone](#iphone-unsigned-ipa-ios-15-or-newer) below.
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
 - `JB4-Monitor-0.5.8.apk` — `ce985e6cac05046edde516b8cbaaf98abcf3e8c1b39d23f40a3eb0c9f68553f6`
-- `JB4Monitor-0.6.1-unsigned.ipa` — `36c7db7d7c66656b8e27aeed6c61d5d9288fc9ed55a300af84aec0323dfeef7a`
+- `JB4Monitor-0.6.2-unsigned.ipa` — `b8175285a09e501f022e494d4790f5d8561a993fae2e6a98219b78cacb9afa07`
 
 ## What the app is
 
@@ -28,7 +30,7 @@ A live-data gauge, logging and tuning companion for a car running a **JB4** tune
 
 ## What it connects to
 
-| Device | Android 0.5.8 | iPhone 0.6.1 | Notes |
+| Device | Android 0.5.8 | iPhone 0.6.2 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
@@ -84,7 +86,7 @@ Newer APKs from this page install over older ones (same signing key). If Android
 
 **You cannot install this app from the App Store, and you cannot install the IPA just by downloading or tapping it in Safari.** The IPA is **unsigned**: iOS only runs apps signed by Apple or by a certificate you control, so you have to sign it yourself first. A free Apple ID is enough.
 
-1. Download `JB4Monitor-0.6.1-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
+1. Download `JB4Monitor-0.6.2-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
 2. Install a sideload/signing tool and use it to sign and install the IPA with your free Apple ID:
    - **AltStore** or **Sideloadly** (signs with your Apple ID from a computer; AltStore can then refresh it automatically while the computer is on the same Wi-Fi)
    - **ESign** or **Feather** (on-device signers; you sign with your own certificate, or an Apple ID/developer certificate you set up in the tool)
