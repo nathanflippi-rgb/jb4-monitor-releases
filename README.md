@@ -8,16 +8,18 @@ This repository holds **downloadable builds only**. **There is no source code in
 
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
-| Android | 0.5.7 | [v0.5.7-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.7-android) | [JB4-Monitor-0.5.7.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.7-android/JB4-Monitor-0.5.7.apk) |
+| Android | 0.5.8 | [v0.5.8-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.8-android) | [JB4-Monitor-0.5.8.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.8-android/JB4-Monitor-0.5.8.apk) |
 | iPhone | 0.6.1 (unsigned) | [v0.6.1-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.1-ios) | [JB4Monitor-0.6.1-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.1-ios/JB4Monitor-0.6.1-unsigned.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
+
+Android 0.5.8 is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Debug/dev builds are separate and unminified.
 
 > **iPhone users:** the IPA is **not on the App Store and cannot be installed by tapping it in Safari.** It is **unsigned**, so iOS will refuse to open it until you **sign and install it yourself** with a free Apple ID using a sideload tool (ESign, Feather, AltStore, Sideloadly, or TrollStore). See [Install → iPhone](#iphone-unsigned-ipa-ios-15-or-newer) below.
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
-- `JB4-Monitor-0.5.7.apk` — `5dc1c82be4ad37aa1d9efd2e0cfa4b2b5a4ee36dcf564e296ddc9ffb8dc48494`
+- `JB4-Monitor-0.5.8.apk` — `ce985e6cac05046edde516b8cbaaf98abcf3e8c1b39d23f40a3eb0c9f68553f6`
 - `JB4Monitor-0.6.1-unsigned.ipa` — `36c7db7d7c66656b8e27aeed6c61d5d9288fc9ed55a300af84aec0323dfeef7a`
 
 ## What the app is
@@ -26,7 +28,7 @@ A live-data gauge, logging and tuning companion for a car running a **JB4** tune
 
 ## What it connects to
 
-| Device | Android 0.5.7 | iPhone 0.6.1 | Notes |
+| Device | Android 0.5.8 | iPhone 0.6.1 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
@@ -72,7 +74,7 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 ## Install
 
 ### Android (APK sideload, Android 8.0 or newer)
-1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.7.apk`.
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.8.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
