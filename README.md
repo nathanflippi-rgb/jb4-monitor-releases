@@ -8,12 +8,12 @@ This repository holds **downloadable builds only**. **There is no source code in
 
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
-| Android | 0.5.8 | [v0.5.8-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.8-android) | [JB4-Monitor-0.5.8.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.8-android/JB4-Monitor-0.5.8.apk) |
+| Android | 0.5.9 | [v0.5.9-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.9-android) | [JB4-Monitor-0.5.9.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.9-android/JB4-Monitor-0.5.9.apk) |
 | iPhone | 0.6.3 (unsigned) | [v0.6.3-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.3-ios) | [JB4Monitor-0.6.3-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.3-ios/JB4Monitor-0.6.3-unsigned.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
-Android 0.5.8 is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Debug/dev builds are separate and unminified.
+Android 0.5.9 is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Includes auto-read-on-connect and a Connect Kit auto-reconnect fix. Debug/dev builds are separate and unminified.
 
 iPhone 0.6.3 is built **symbol-stripped, with Swift reflection metadata removed and the protocol Bluetooth IDs hidden** (harder to decompile). It stays unsigned, so you sign it yourself.
 
@@ -21,7 +21,7 @@ iPhone 0.6.3 is built **symbol-stripped, with Swift reflection metadata removed 
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
-- `JB4-Monitor-0.5.8.apk` — `ce985e6cac05046edde516b8cbaaf98abcf3e8c1b39d23f40a3eb0c9f68553f6`
+- `JB4-Monitor-0.5.9.apk` — `5cad17f90b625866402ab5ec9c6187ff730e95dc0ebf855a63807eb0ad3eb59e`
 - `JB4Monitor-0.6.3-unsigned.ipa` — `1951e3d403246006ea70ab00cb46a49a54798597a56ecf73c9388c9f5780a557`
 
 ## What the app is
@@ -57,6 +57,7 @@ Bluetooth permissions are requested on first launch (Android: "Nearby devices"; 
 
 **JB4 control** (these write to your tuner — see the safety note below)
 - Map switching (maps 0–8), fault code read/clear, board/firmware info.
+- **Auto-read from JB4 on connect** (optional checkbox under Read from JB4): loads Map 6 / user adjustments and E85/WMI after each successful connect.
 - **Read from JB4**: reads the board's live settings first; nothing can be written until a full successful read.
 - **Map 6 Custom and user-adjustment editor** (boost, fuel and duty tables, settings toggles, user adjustments) and an **E85 / WMI editor** (methanol, external output, ethanol options, methanol prime). Each write makes an automatic backup first, shows a diff, requires an "engine off, ignition on" confirmation, then reads back and verifies. Profiles save/load as files.
 - Firmware screen can list and download/verify JB4 firmware. **Flashing firmware is disabled** in both apps.
@@ -76,7 +77,7 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 ## Install
 
 ### Android (APK sideload, Android 8.0 or newer)
-1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.8.apk`.
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.9.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
