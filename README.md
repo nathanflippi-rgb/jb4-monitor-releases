@@ -30,7 +30,7 @@ A live-data gauge, logging and tuning companion for a car running a **JB4** tune
 
 ## What it connects to
 
-| Device | Android 0.5.8 | iPhone 0.6.3 | Notes |
+| Device | Android 0.5.9 | iPhone 0.6.3 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
