@@ -9,20 +9,20 @@ This repository holds **downloadable builds only**. **There is no source code in
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
 | Android | 0.6.0 | [v0.6.0-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.0-android) | [AdvancedLoggingCompanion-0.6.0.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.0-android/AdvancedLoggingCompanion-0.6.0.apk) |
-| iPhone (Advanced Logging Companion) | 0.6.4 (unsigned) | [v0.6.4-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.4-ios) | [AdvancedLoggingCompanion-0.6.4-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.4-ios/AdvancedLoggingCompanion-0.6.4-unsigned.ipa) |
+| iPhone (Advanced Logging Companion) | 0.6.5 (unsigned) | [v0.6.5-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.5-ios) | [AdvancedLoggingCompanion-0.6.5-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.5-ios/AdvancedLoggingCompanion-0.6.5-unsigned.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
 Android 0.6.0 (**Advanced Logging Companion**) is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Includes auto-read-on-connect and a Connect Kit auto-reconnect fix. Debug/dev builds are separate and unminified.
 
-iPhone 0.6.4 is built **symbol-stripped, with Swift reflection metadata removed and the protocol Bluetooth IDs hidden** (harder to decompile). It stays unsigned, so you sign it yourself.
+iPhone 0.6.5 is built **symbol-stripped, with Swift reflection metadata removed and the protocol Bluetooth IDs hidden** (harder to decompile). It stays unsigned, so you sign it yourself.
 
 > **iPhone users:** the IPA is **not on the App Store and cannot be installed by tapping it in Safari.** It is **unsigned**, so iOS will refuse to open it until you **sign and install it yourself** with a free Apple ID using a sideload tool (ESign, Feather, AltStore, Sideloadly, or TrollStore). See [Install → iPhone](#iphone-unsigned-ipa-ios-15-or-newer) below.
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
 - `AdvancedLoggingCompanion-0.6.0.apk` — `e4832ecc9b9831f6a0ed4e77db8ed87ca10c25e27e5a96532cc64e10d46685cf`
-- `AdvancedLoggingCompanion-0.6.4-unsigned.ipa` — `d5e6b26bc412dcc0645c9f80c6d1f69f8c6f6ae45a1ccbf3d2ce8d7e75a35db2`
+- `AdvancedLoggingCompanion-0.6.5-unsigned.ipa` — `513a77afbf5ba62d2adf75142c65a421ca904993827638dd3ec261d829632453`
 
 ## What the app is
 
@@ -30,7 +30,7 @@ SHA-256 of the current files:
 
 ## What it connects to
 
-| Device | Android 0.6.0 | iPhone 0.6.4 | Notes |
+| Device | Android 0.6.0 | iPhone 0.6.5 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
@@ -87,7 +87,7 @@ Newer APKs from this page install over older ones (same signing key). If Android
 
 **You cannot install this app from the App Store, and you cannot install the IPA just by downloading or tapping it in Safari.** The IPA is **unsigned**: iOS only runs apps signed by Apple or by a certificate you control, so you have to sign it yourself first. A free Apple ID is enough.
 
-1. Download `AdvancedLoggingCompanion-0.6.4-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
+1. Download `AdvancedLoggingCompanion-0.6.5-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
 2. Install a sideload/signing tool and use it to sign and install the IPA with your free Apple ID:
    - **AltStore** or **Sideloadly** (signs with your Apple ID from a computer; AltStore can then refresh it automatically while the computer is on the same Wi-Fi)
    - **ESign** or **Feather** (on-device signers; you sign with your own certificate, or an Apple ID/developer certificate you set up in the tool)
