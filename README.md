@@ -22,7 +22,7 @@ iPhone 0.6.3 is built **symbol-stripped, with Swift reflection metadata removed 
 
 SHA-256 of the current files:
 - `JB4-Monitor-0.5.9.apk` — `5cad17f90b625866402ab5ec9c6187ff730e95dc0ebf855a63807eb0ad3eb59e`
-- `JB4Monitor-0.6.3-unsigned.ipa` — `1951e3d403246006ea70ab00cb46a49a54798597a56ecf73c9388c9f5780a557`
+- `JB4Monitor-0.6.3-unsigned.ipa` — `85794e2b36f340442b3b1fd5c431bb6923563e9b66d6f5948a4dfbdc3ce6b77f`
 
 ## What the app is
 
