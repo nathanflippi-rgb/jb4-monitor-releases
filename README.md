@@ -1,10 +1,83 @@
 # JB4 Monitor – downloads
 
-This repository holds **downloadable builds only**. There is **no source code** here.
+This repository holds **downloadable builds only**. **There is no source code in this repository** — just this README and the compiled apps on the Releases page.
 
-Go to the **[Releases](../../releases)** page and download:
+> **Disclaimer.** JB4 Monitor is an independent app. It is **not affiliated with, endorsed by, or associated with BMS (Burger Motorsports/JB4), Dragy, or Fuel-It.** Any issues or bugs must be reported through the app, not to those companies.
 
-- **Android** – `JB4-Monitor-<version>.apk` (Android 8.0+; allow "install unknown apps" for your browser/file manager)
-- **iPhone** – `JB4Monitor-<version>-unsigned.ipa` (unsigned; you must sign/sideload it yourself, e.g. with AltStore, Sideloadly or TrollStore)
+## Downloads (latest)
 
-JB4 Monitor is an independent app. It is **not affiliated with, endorsed by, or associated with BMS (Burger Motorsports/JB4), Dragy, or Fuel-It.** Please report any issues or bugs through the app, not to those companies.
+| Platform | Version | Release page | Direct download |
+|---|---|---|---|
+| Android | 0.5.7 | [v0.5.7-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.5.7-android) | [JB4-Monitor-0.5.7.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.5.7-android/JB4-Monitor-0.5.7.apk) |
+| iPhone | 0.6.1 (unsigned) | [v0.6.1-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.1-ios) | [JB4Monitor-0.6.1-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.1-ios/JB4Monitor-0.6.1-unsigned.ipa) |
+
+All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
+
+SHA-256 of the current files:
+- `JB4-Monitor-0.5.7.apk` — `5dc1c82be4ad37aa1d9efd2e0cfa4b2b5a4ee36dcf564e296ddc9ffb8dc48494`
+- `JB4Monitor-0.6.1-unsigned.ipa` — `36c7db7d7c66656b8e27aeed6c61d5d9288fc9ed55a300af84aec0323dfeef7a`
+
+## What the app is
+
+A live-data gauge, logging and tuning companion for a car running a **JB4** tuner (built and tested around a 2022 Genesis G70 3.3T). It talks to your JB4's Bluetooth adapter directly over Bluetooth. **No JB4 account, login or licence is used or needed.**
+
+## What it connects to
+
+| Device | Android 0.5.7 | iPhone 0.6.1 | Notes |
+|---|---|---|---|
+| **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
+| **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
+| **Classic Bluetooth (SPP) JB4 adapters** | Yes | No | iPhones only allow Bluetooth LE for apps, so this can't exist on iOS. |
+| **Fuel-It! ethanol analyzer** (Bluetooth) | Yes | Yes | Ethanol % and fuel temperature, with PIN verification and a shareable hex log. Read-only; the app never changes the analyzer's PIN, output mode, calibration or firmware. |
+| **CANflex** (BMS flex-fuel kit, Bluetooth) | Yes | Yes | Read-only: ethanol % and fuel pressure, plus a probe/diagnostic screen. |
+| **Dragy** GPS (Bluetooth) and generic BLE GPS / phone GPS | Yes | Yes | Used for speed in the timer and dyno ("prefer Dragy" option). Implemented from the Dragy's published Bluetooth behaviour; it is a speed source only. |
+
+Bluetooth permissions are requested on first launch (Android: "Nearby devices"; iPhone: Bluetooth).
+
+## What it can do
+
+**Gauges and dashboard**
+- Free-form, editable gauge dashboard: drag, resize, add/duplicate/remove gauges, multiple layouts (separate landscape layout), tab bar you can show/hide/reorder, auto-lock, gauge smoothing.
+- 12 gauge styles (dials, bars, digital, sparkline, OEM-style sport/comfort, JB4 graph/dial, G70 dial/bar/MID), colours, warning zones, peak hold, units (speed, temperature, boost, AFR/λ, vacuum).
+- Live channels from the JB4 (boost, RPM, speed, AFR, timing, etc.), plus **Ethanol %** and **Fuel Temp** when a Fuel-It! or CANflex is connected.
+- Demo mode that simulates a drive, so you can try the app with no car.
+
+**Logging and graphs**
+- One-tap logging and armed **auto-log** (pedal trigger, pre/post roll, minimum speed, maximum length), 5/10/20 Hz, CSV files you can share.
+- Live graph with freeze, zoom/pan and cursor readout; log replay with channel selection, peaks and export (CSV/PNG); issue-event markers (IAT, lean, knock, timing, boost drop/overshoot/under-target, wastegate, etc.).
+- Import JB4 Mobile CSV logs and overlay them on your own logs.
+- Raw hex log of every Bluetooth byte for troubleshooting.
+
+**JB4 control** (these write to your tuner — see the safety note below)
+- Map switching (maps 0–8), fault code read/clear, board/firmware info.
+- **Read from JB4**: reads the board's live settings first; nothing can be written until a full successful read.
+- **Map 6 Custom and user-adjustment editor** (boost, fuel and duty tables, settings toggles, user adjustments) and an **E85 / WMI editor** (methanol, external output, ethanol options, methanol prime). Each write makes an automatic backup first, shows a diff, requires an "engine off, ignition on" confirmation, then reads back and verifies. Profiles save/load as files.
+- Firmware screen can list and download/verify JB4 firmware. **Flashing firmware is disabled** in both apps.
+
+**Performance tools**
+- Performance timer (0–60, 0–100, 0–130, 60–130, ⅛ and ¼ mile, splits, history).
+- Dyno: by-pull and live, with your own vehicle setup, JB4 log import and export.
+
+**Other**
+- Saved setups you can share between the Android and iPhone apps, orientation lock, keep-screen-on, full screen, splash screen, and a one-time "not affiliated" notice on first launch.
+- Android only: a foreground service keeps the connection and logging alive with the screen off; logs are also copied to Downloads/JB4Monitor. On iPhone, background logging is best-effort, so keep the app open for a guaranteed log.
+
+## Safety
+
+Writing to a tuner can affect how your engine runs. Only use the write features if you understand them, with the car parked, engine off and ignition on. Save a backup profile first. Writes to the JB4 Pro adapter are off until you turn them on and are less proven than the legacy Connect Kit. Use at your own risk.
+
+## Install
+
+**Android (APK sideload, Android 8.0 or newer)**
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.7.apk`.
+2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
+3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
+
+Newer APKs from this page install over older ones (same signing key). If Android refuses an update, uninstall first (this clears app data).
+
+**iPhone (unsigned IPA, iOS 15 or newer)**
+The IPA is **unsigned** — you must sign it yourself with your own Apple ID or certificate. Download `JB4Monitor-0.6.1-unsigned.ipa`, then install it with an on-device or desktop signer such as **ESign**, **Feather**, **AltStore** or **Sideloadly** (or **TrollStore** where supported). Free Apple IDs expire after 7 days and need re-signing. On first launch tap **Allow** for Bluetooth.
+
+## Source code
+
+**No source code is published here or in the releases.** This repository only contains builds and this README.
