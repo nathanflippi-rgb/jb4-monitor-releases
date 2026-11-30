@@ -13,6 +13,9 @@ This repository holds **downloadable builds only**. **There is no source code in
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
+> **iPhone users:** the IPA is **not on the App Store and cannot be installed by tapping it in Safari.** It is **unsigned**, so iOS will refuse to open it until you **sign and install it yourself** with a free Apple ID using a sideload tool (ESign, Feather, AltStore, Sideloadly, or TrollStore). See [Install → iPhone](#iphone-unsigned-ipa-ios-15-or-newer) below.
+> **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
+
 SHA-256 of the current files:
 - `JB4-Monitor-0.5.7.apk` — `5dc1c82be4ad37aa1d9efd2e0cfa4b2b5a4ee36dcf564e296ddc9ffb8dc48494`
 - `JB4Monitor-0.6.1-unsigned.ipa` — `36c7db7d7c66656b8e27aeed6c61d5d9288fc9ed55a300af84aec0323dfeef7a`
@@ -68,15 +71,25 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 
 ## Install
 
-**Android (APK sideload, Android 8.0 or newer)**
+### Android (APK sideload, Android 8.0 or newer)
 1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.5.7.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
 Newer APKs from this page install over older ones (same signing key). If Android refuses an update, uninstall first (this clears app data).
 
-**iPhone (unsigned IPA, iOS 15 or newer)**
-The IPA is **unsigned** — you must sign it yourself with your own Apple ID or certificate. Download `JB4Monitor-0.6.1-unsigned.ipa`, then install it with an on-device or desktop signer such as **ESign**, **Feather**, **AltStore** or **Sideloadly** (or **TrollStore** where supported). Free Apple IDs expire after 7 days and need re-signing. On first launch tap **Allow** for Bluetooth.
+### iPhone (unsigned IPA, iOS 15 or newer)
+
+**You cannot install this app from the App Store, and you cannot install the IPA just by downloading or tapping it in Safari.** The IPA is **unsigned**: iOS only runs apps signed by Apple or by a certificate you control, so you have to sign it yourself first. A free Apple ID is enough.
+
+1. Download `JB4Monitor-0.6.1-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
+2. Install a sideload/signing tool and use it to sign and install the IPA with your free Apple ID:
+   - **AltStore** or **Sideloadly** (signs with your Apple ID from a computer; AltStore can then refresh it automatically while the computer is on the same Wi-Fi)
+   - **ESign** or **Feather** (on-device signers; you sign with your own certificate, or an Apple ID/developer certificate you set up in the tool)
+   - **TrollStore** (only on iOS versions it supports; installs permanently without an Apple ID)
+3. On first launch, tap **Allow** for Bluetooth. If iOS says the developer isn't trusted, go to Settings → General → VPN & Device Management and trust your own Apple ID profile.
+
+**Free Apple ID limit:** apps signed with a free Apple ID (free Apple Developer account) normally **expire after about 7 days** and stop opening until you **re-sign / renew** them (AltStore can auto-refresh; others need you to sign again). A free Apple ID is also limited to about 3 sideloaded apps at a time. Paid Apple Developer accounts last about a year. TrollStore installs do not expire. Your app data and logs normally stay when you re-sign the same app.
 
 ## Source code
 
