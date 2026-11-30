@@ -8,8 +8,8 @@ This repository holds **downloadable builds only**. **There is no source code in
 
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
-| Android | 0.6.0 | [v0.6.0-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.0-android) | [JB4-Monitor-0.6.0.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.0-android/JB4-Monitor-0.6.0.apk) |
-| iPhone (Advanced Logging Companion) | 0.6.4 (unsigned) | [v0.6.4-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.4-ios) | [JB4Monitor-0.6.4-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.4-ios/JB4Monitor-0.6.4-unsigned.ipa) |
+| Android | 0.6.0 | [v0.6.0-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.0-android) | [AdvancedLoggingCompanion-0.6.0.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.0-android/AdvancedLoggingCompanion-0.6.0.apk) |
+| iPhone (Advanced Logging Companion) | 0.6.4 (unsigned) | [v0.6.4-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.4-ios) | [AdvancedLoggingCompanion-0.6.4-unsigned.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.4-ios/AdvancedLoggingCompanion-0.6.4-unsigned.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
@@ -21,8 +21,8 @@ iPhone 0.6.4 is built **symbol-stripped, with Swift reflection metadata removed 
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
-- `JB4-Monitor-0.6.0.apk` — `e4832ecc9b9831f6a0ed4e77db8ed87ca10c25e27e5a96532cc64e10d46685cf`
-- `JB4Monitor-0.6.4-unsigned.ipa` — `d5e6b26bc412dcc0645c9f80c6d1f69f8c6f6ae45a1ccbf3d2ce8d7e75a35db2`
+- `AdvancedLoggingCompanion-0.6.0.apk` — `e4832ecc9b9831f6a0ed4e77db8ed87ca10c25e27e5a96532cc64e10d46685cf`
+- `AdvancedLoggingCompanion-0.6.4-unsigned.ipa` — `d5e6b26bc412dcc0645c9f80c6d1f69f8c6f6ae45a1ccbf3d2ce8d7e75a35db2`
 
 ## What the app is
 
@@ -77,7 +77,7 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 ## Install
 
 ### Android (APK sideload, Android 8.0 or newer)
-1. On your phone, open the Android direct-download link above (or the Releases page) and download `JB4-Monitor-0.6.0.apk`.
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `AdvancedLoggingCompanion-0.6.0.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
@@ -87,7 +87,7 @@ Newer APKs from this page install over older ones (same signing key). If Android
 
 **You cannot install this app from the App Store, and you cannot install the IPA just by downloading or tapping it in Safari.** The IPA is **unsigned**: iOS only runs apps signed by Apple or by a certificate you control, so you have to sign it yourself first. A free Apple ID is enough.
 
-1. Download `JB4Monitor-0.6.4-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
+1. Download `AdvancedLoggingCompanion-0.6.4-unsigned.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
 2. Install a sideload/signing tool and use it to sign and install the IPA with your free Apple ID:
    - **AltStore** or **Sideloadly** (signs with your Apple ID from a computer; AltStore can then refresh it automatically while the computer is on the same Wi-Fi)
    - **ESign** or **Feather** (on-device signers; you sign with your own certificate, or an Apple ID/developer certificate you set up in the tool)
