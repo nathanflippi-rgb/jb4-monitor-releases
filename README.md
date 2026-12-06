@@ -72,6 +72,25 @@ Bluetooth permissions are requested on first launch (Android: "Nearby devices"; 
 - Saved setups you can share between the Android and iPhone apps, orientation lock, keep-screen-on, full screen, splash screen, and a one-time "not affiliated" notice on first launch.
 - Android only: a foreground service keeps the connection and logging alive with the screen off; logs are also copied to Downloads/JB4Monitor. On iPhone, background logging is best-effort, so keep the app open for a guaranteed log.
 
+
+## Custom gauges
+
+You can email a photo, screenshot, or sketch of the gauge layout you want and get back a setup file to import on your phone or AI box. Gauge setups can be exported and imported, so every device can use the same custom layout.
+
+1. Email [nathanflippo662@gmail.com](mailto:nathanflippo662@gmail.com?subject=%5BCustom%20Gauge%5D) with a subject that **starts with** `[Custom Gauge]`, for example `[Custom Gauge] G70 landscape boost layout`.
+2. Attach the photo, screenshot, or sketch, and in the email say:
+   - which device it’s for (phone portrait, phone landscape, AI box / Carlinkit, or iPhone)
+   - what you want on each gauge (boost, AFR, IAT, and so on)
+   - what you connect (JB4, Dragy, Fuel-It, CANflex)
+3. You’ll get a `.jb4setup` import file back by email. If you already have a setup you don’t want to lose, attach your exported `.jb4setup` file too and the new layout can be added into it.
+
+**How to import**
+
+- **Android:** open the attachment and choose Advanced Logging Companion, or go to **Settings** (the tab or the ⚙ button) → **Setups: save / load / share / import…** → **Import setup file…**, then tap **Load**. Loading first saves your current setup as an Auto-backup, then restarts the app.
+- **iPhone:** go to **Settings** → **Setups: save / load / share / import…** → **Import setup file…**, then tap **Load**. You can also open **Setups (export / import)…** from the dashboard. Save your current setup first — the iPhone app does not auto-backup before loading.
+
+Loading a setup replaces your current settings and layouts, which is why the backup step matters. To copy a layout you already made, use **Share** on that setup and import the file on your other device the same way.
+
 ## Safety
 
 Writing to a tuner can affect how your engine runs. Only use the write features if you understand them, with the car parked, engine off and ignition on. Save a backup profile first. Writes to the JB4 Pro adapter are off until you turn them on and are less proven than the legacy Connect Kit. Use at your own risk.
