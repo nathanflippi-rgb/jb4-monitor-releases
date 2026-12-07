@@ -10,12 +10,16 @@ This repository holds **downloadable builds only**. **There is no source code in
 
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
-| Android | 0.6.8 | [v0.6.8-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.8-android) | [AdvancedLoggingCompanion-0.6.8.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.8-android/AdvancedLoggingCompanion-0.6.8.apk) |
-| iPhone (Advanced Logging Companion) | 0.6.9 | [v0.6.9-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.9-ios) | [AdvancedLoggingCompanion-0.6.9.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.9-ios/AdvancedLoggingCompanion-0.6.9.ipa) |
+| Android | 0.6.9 | [v0.6.9-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.9-android) | [AdvancedLoggingCompanion-0.6.9.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.9-android/AdvancedLoggingCompanion-0.6.9.apk) |
+| iPhone (Advanced Logging Companion) | 0.6.10 | [v0.6.10-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.10-ios) | [AdvancedLoggingCompanion-0.6.10.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.10-ios/AdvancedLoggingCompanion-0.6.10.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
-Android 0.6.8 (**Advanced Logging Companion**) is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). N Performance is now a built-in gauge layout in the layout picker (read-only; copy it to customize) instead of a bottom tab. The meth-not-spraying flag checks that the trims and the IAT both drop once meth hits 100% at WOT, and says which one failed. Updating over 0.6.7 keeps layouts. Same signing key as 0.6.7, so it installs over it. Debug/dev builds are separate and unminified.
+Android 0.6.9 (**Advanced Logging Companion**) makes the Map gauge show the current map on the **JB4 Pro** adapter (the app now asks the Pro for the active map every ~5 s and after a map change). Nothing changes for the older Connect Kits or SPP adapters. Same signing key as 0.6.8, so it installs over it and keeps layouts. v0.6.8 stays available until 0.6.9 is tested.
+
+iPhone 0.6.10 fixes the map buttons on the JB4 screen: the confirm is now inline (Switch / Cancel), a "Map n sent" message appears, and every map tap is logged. v0.6.9 and v0.6.8 stay available until it is tested.
+
+Android 0.6.8 / 0.6.9 (**Advanced Logging Companion**) is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). N Performance is now a built-in gauge layout in the layout picker (read-only; copy it to customize) instead of a bottom tab. The meth-not-spraying flag checks that the trims and the IAT both drop once meth hits 100% at WOT, and says which one failed. Updating over 0.6.7 keeps layouts. Same signing key as 0.6.7, so it installs over it. Debug/dev builds are separate and unminified.
 
 iPhone 0.6.8 keeps the Swift reflection metadata SwiftUI needs to draw the first screen. 0.6.2 through 0.6.7 stripped that metadata and opened to a black screen. The IPA has an ad-hoc signature so a sideload tool can re-sign it.
 
@@ -23,6 +27,8 @@ iPhone 0.6.8 keeps the Swift reflection metadata SwiftUI needs to draw the first
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
+- `AdvancedLoggingCompanion-0.6.9.apk` — `2eda1e1504d0db265069b6cf6b5fe22124171b8e5d289dca328995fc6c332b9e`
+- `AdvancedLoggingCompanion-0.6.10.ipa` — `a82e5968f13c656fab19b8c4667607c407f82788d031b4ec62f8f910fe4b87ad`
 - `AdvancedLoggingCompanion-0.6.8.apk` — `e42a4a3c7d92cdf22e9b283e1212885a460ada09b6bbf24b4b3762ca88c168d8`
 - `AdvancedLoggingCompanion-0.6.8.ipa` — `9656cb0de1c97d5388e3b7c94312e5e1b91c08265fe85b1622a29030eaa11371`
 
@@ -32,7 +38,7 @@ SHA-256 of the current files:
 
 ## What it connects to
 
-| Device | Android 0.6.8 | iPhone 0.6.8 | Notes |
+| Device | Android 0.6.9 | iPhone 0.6.10 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
@@ -98,7 +104,7 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 ## Install
 
 ### Android (APK sideload, Android 8.0 or newer)
-1. On your phone, open the Android direct-download link above (or the Releases page) and download `AdvancedLoggingCompanion-0.6.8.apk`.
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `AdvancedLoggingCompanion-0.6.9.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
@@ -108,7 +114,7 @@ Newer APKs from this page install over older ones (same signing key). If Android
 
 **You cannot install this app from the App Store, and you cannot install the IPA just by downloading or tapping it in Safari.** The IPA carries an ad-hoc signature so a sideload tool can re-sign it. iOS still only runs it after you sign it with a certificate you control. A free Apple ID is enough.
 
-1. Download `AdvancedLoggingCompanion-0.6.8.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
+1. Download `AdvancedLoggingCompanion-0.6.10.ipa` from the iPhone direct-download link above (or the [Releases page](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases)). On the iPhone, save it to the Files app.
 2. Install a sideload/signing tool and use it to sign and install the IPA with your free Apple ID:
    - **AltStore** or **Sideloadly** (signs with your Apple ID from a computer; AltStore can then refresh it automatically while the computer is on the same Wi-Fi)
    - **ESign** or **Feather** (on-device signers; you sign with your own certificate, or an Apple ID/developer certificate you set up in the tool)
