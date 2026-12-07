@@ -10,12 +10,12 @@ This repository holds **downloadable builds only**. **There is no source code in
 
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
-| Android | 0.6.1 | [v0.6.1-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.1-android) | [AdvancedLoggingCompanion-0.6.1.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.1-android/AdvancedLoggingCompanion-0.6.1.apk) |
+| Android | 0.6.7 | [v0.6.7-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.7-android) | [AdvancedLoggingCompanion-0.6.7.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.7-android/AdvancedLoggingCompanion-0.6.7.apk) |
 | iPhone (Advanced Logging Companion) | 0.6.8 | [v0.6.8-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.8-ios) | [AdvancedLoggingCompanion-0.6.8.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.8-ios/AdvancedLoggingCompanion-0.6.8.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
-Android 0.6.1 (**Advanced Logging Companion**) is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). Adds a **Report an issue** button in Settings (prefilled email plus the latest log attached) and the 3.3 TECH logo. Same signing key as 0.6.0, so it installs over it. Debug/dev builds are separate and unminified.
+Android 0.6.7 (**Advanced Logging Companion**) is built with **R8 minify + obfuscate + resource shrink** (harder to decompile). It adds the N Performance page in real Hyundai N colors, N gauges for custom layouts, Dragy Elevation/DA, Run Detail with splits and event markers, custom timer modes, new log flags, and safe layout import that never wipes existing layouts. Same signing key as 0.6.1, so it installs over it. Debug/dev builds are separate and unminified.
 
 iPhone 0.6.8 keeps the Swift reflection metadata SwiftUI needs to draw the first screen. 0.6.2 through 0.6.7 stripped that metadata and opened to a black screen. The IPA has an ad-hoc signature so a sideload tool can re-sign it.
 
@@ -23,7 +23,7 @@ iPhone 0.6.8 keeps the Swift reflection metadata SwiftUI needs to draw the first
 > **Android users:** just download the APK and open it — no signing needed (see [Install → Android](#android-apk-sideload-android-80-or-newer)).
 
 SHA-256 of the current files:
-- `AdvancedLoggingCompanion-0.6.1.apk` — `877cc78901e13ec0a78aa49a75a6fedcb36ea2fb8f6fd2ebdb052e95a5cc50d1`
+- `AdvancedLoggingCompanion-0.6.7.apk` — `fbad8a15a60430767495832f678f34898f3f6d9a57f105e914043ed23d12f182`
 - `AdvancedLoggingCompanion-0.6.8.ipa` — `9656cb0de1c97d5388e3b7c94312e5e1b91c08265fe85b1622a29030eaa11371`
 
 ## What the app is
@@ -32,7 +32,7 @@ SHA-256 of the current files:
 
 ## What it connects to
 
-| Device | Android 0.6.1 | iPhone 0.6.8 | Notes |
+| Device | Android 0.6.7 | iPhone 0.6.8 | Notes |
 |---|---|---|---|
 | **JB4 Connect Kit** (legacy BLE adapter: R3, R3.6/R3.7, R3.8) | Yes | Yes | Auto-detects the kit generation, PIN (default 1234), auto-reconnect. |
 | **JB4 Pro adapter** (advertises as `JB4PRO`) | Yes | Yes | Separate **Connect JB4 Pro** button. **Anything that writes to the JB4 is OFF by default on the Pro** until you tick **Allow writes on JB4 Pro**. |
@@ -98,7 +98,7 @@ Writing to a tuner can affect how your engine runs. Only use the write features 
 ## Install
 
 ### Android (APK sideload, Android 8.0 or newer)
-1. On your phone, open the Android direct-download link above (or the Releases page) and download `AdvancedLoggingCompanion-0.6.1.apk`.
+1. On your phone, open the Android direct-download link above (or the Releases page) and download `AdvancedLoggingCompanion-0.6.7.apk`.
 2. Open the file. If asked, allow your browser or file manager to **install unknown apps**.
 3. Tap **Install**, then open the app and allow Bluetooth ("Nearby devices") and notifications.
 
