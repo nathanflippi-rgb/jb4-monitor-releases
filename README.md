@@ -11,7 +11,7 @@ This repository holds **downloadable builds only**. **There is no source code in
 | Platform | Version | Release page | Direct download |
 |---|---|---|---|
 | Android | 0.6.7 | [v0.6.7-android](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.7-android) | [AdvancedLoggingCompanion-0.6.7.apk](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.7-android/AdvancedLoggingCompanion-0.6.7.apk) |
-| iPhone (Advanced Logging Companion) | 0.6.8 | [v0.6.8-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.8-ios) | [AdvancedLoggingCompanion-0.6.8.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.8-ios/AdvancedLoggingCompanion-0.6.8.ipa) |
+| iPhone (Advanced Logging Companion) | 0.6.9 | [v0.6.9-ios](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/tag/v0.6.9-ios) | [AdvancedLoggingCompanion-0.6.9.ipa](https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases/download/v0.6.9-ios/AdvancedLoggingCompanion-0.6.9.ipa) |
 
 All releases: https://github.com/nathanflippi-rgb/jb4-monitor-releases/releases
 
